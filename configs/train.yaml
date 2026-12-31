@@ -1,0 +1,43 @@
+model:
+  name: Qwen3.5-4B
+  path: /path/to/workspace/Astra-CogDistill-VLA/models/Qwen3.5-4B
+  finetuning: full
+
+data:
+  release_root: /path/to/workspace/kinex_astra_qwen_distill/raw_data
+  processed_dir: /path/to/workspace/kinex_astra_qwen_distill/processed_data
+  train_file: train.jsonl
+  validation_file: validation.jsonl
+
+sequence:
+  max_length: 16384        # 53% of decisions exceed 8192 -> 16384 required
+  max_images: 8            # median visible obs is 8; P95 is 31 (budget-capped)
+  max_history: 6
+  dynamic_batching: true
+
+training:
+  epochs: 3
+  optimizer: AdamW
+  learning_rate: 1.0e-5
+  scheduler: cosine
+  warmup_steps: 20
+  weight_decay: 0.01
+  precision: bf16
+  gradient_checkpointing: true
+  bf16_optimizer_state: true   # measured: fp32 AdamW states OOM at 60.96GB
+  effective_batch_size: 16
+  per_device_micro_batch: 1
+  gradient_accumulation: 2
+  total_steps: 135          # 3 epochs x ~45 optimizer steps
+  log_every: 5
+  save_every: 45
+  seed: 20261119
+  output_dir: /path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_formal
+
+loss:
+  type: assistant_token_cross_entropy
+  supervise_assistant: true
+  supervise_tool_call: true
+  mask_system: true
+  mask_user: true
+  mask_tool_result: true

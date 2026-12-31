@@ -1,0 +1,43 @@
+﻿metric,value,scope,note
+episodes_total,396,release,396 = 132 tasks x 3 cases
+libero_episodes,120,LIBERO,"40 tasks x 3 cases, all seed 0"
+libero_success,102,LIBERO,
+libero_failure,18,LIBERO,
+libero_success_astra-control,34,astra-control,of 40
+libero_success_astra-device,34,astra-device,of 40
+libero_success_astra-kinex,34,astra-kinex,of 40
+success_set_intersection_ABC,31,LIBERO,identical seeds but different rollouts -> sets differ
+success_set_union_ABC,37,LIBERO,
+sessions_on_disk,40,astra-kinex/LIBERO,only case with sessions locally
+assistant_decisions,1052,astra-kinex/LIBERO,real model decision boundaries
+tool_calls_total,1254,astra-kinex/LIBERO,parts[].type=='tool'
+images_total,862,astra-kinex/LIBERO,unique obs frames referenced
+tool_errors,63,astra-kinex/LIBERO,incl. failures recovered inside success eps
+decisions_per_ep_min,16,astra-kinex/LIBERO,
+decisions_per_ep_median,24.5,astra-kinex/LIBERO,
+decisions_per_ep_max,55,astra-kinex/LIBERO,
+imgs_per_ep_min,8,astra-kinex/LIBERO,
+imgs_per_ep_max,55,astra-kinex/LIBERO,
+prefix_chars_p50,27648,decision,
+prefix_chars_p95,54793,decision,
+prefix_tokens_est_p50,8640,decision,chars/3.2 estimate
+prefix_tokens_est_p95,17122,decision,chars/3.2 estimate
+prefix_tokens_est_max,21537,decision,chars/3.2 estimate
+turns_over_8192_tok,558,decision,53.0% of decisions
+max_visible_images_at_decision,55,decision,cumulative obs in context
+median_visible_images_at_decision,8,decision,
+tool_exec,556,astra-kinex/LIBERO,
+tool_read,254,astra-kinex/LIBERO,
+tool_bash,132,astra-kinex/LIBERO,
+tool_write,80,astra-kinex/LIBERO,
+tool_ls,72,astra-kinex/LIBERO,
+tool_devices,69,astra-kinex/LIBERO,
+tool_device_stop,40,astra-kinex/LIBERO,
+tool_edit,32,astra-kinex/LIBERO,
+tool_device,12,astra-kinex/LIBERO,
+tool_relative_pose,4,astra-kinex/LIBERO,
+tool_servo,3,astra-kinex/LIBERO,
+seed_unique,1,LIBERO,all 0 -> no seed diversity
+tasks_with_instruction_override,25,LIBERO,of 40; policy=modified
+steps_budget,605,LIBERO,max_steps; stop_on_success=true
+native_step_median,252.5,LIBERO,successful eps

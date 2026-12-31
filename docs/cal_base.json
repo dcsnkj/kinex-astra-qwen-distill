@@ -1,0 +1,30 @@
+{
+ "tag": "cal_base",
+ "model": "/path/to/workspace/Astra-CogDistill-VLA/models/Qwen3.5-4B",
+ "init_idx": 0,
+ "results": [
+  {
+   "task": 1,
+   "suite": "libero_10",
+   "init_idx": 0,
+   "native_instruction": "put both the alphabet soup and the tomato sauce in the basket",
+   "instruction_used": "put both the blue-and-yellow alphabet soup can and the tomato sauce in the basket",
+   "decisions": 4,
+   "invalid_tool": 0,
+   "parse_fail": 3,
+   "exec_failed": 0,
+   "success": false,
+   "actions": [
+    {
+     "step": 0,
+     "ops": 0,
+     "executed": 0,
+     "failed": []
+    }
+   ],
+   "model": "/path/to/workspace/Astra-CogDistill-VLA/models/Qwen3.5-4B",
+   "terminated_reason": "repeated_parse_failure",
+   "runtime_s": 325.4
+  }
+ ]
+}

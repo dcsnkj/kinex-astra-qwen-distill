@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+env/
+.venv*/
+venv/
+
+# Weights, datasets, and runtime outputs
+checkpoints/
+raw_data/
+processed_data*/
+logs/
+kernel_meta/
+fusion_result.json
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+*.mp4
+*.npy
+*.npz
+*.jsonl
+!code/**/*.json
+
+# OS / IDE / Secrets
+.DS_Store
+Thumbs.db
+.vscode/
+.env
+*.pem
+*.key

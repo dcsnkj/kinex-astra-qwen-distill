@@ -1,0 +1,1275 @@
+{
+ "tag": "mt_s60",
+ "model": "/path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_d1v3/step_00060",
+ "init_idx": 0,
+ "results": [
+  {
+   "task": 2,
+   "suite": "libero_10",
+   "init_idx": 0,
+   "native_instruction": "put both the cream cheese box and the butter in the basket",
+   "instruction_used": "put both the white-and-blue cream cheese box and the butter in the basket",
+   "decisions": 50,
+   "invalid_tool": 0,
+   "parse_fail": 0,
+   "exec_failed": 0,
+   "success": false,
+   "actions": [
+    {
+     "step": 0,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 1,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 2,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 3,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 4,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 5,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 6,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 7,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 8,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 9,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 10,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 11,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 12,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 13,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 14,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 15,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 16,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 17,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 18,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 19,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 20,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 21,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 22,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 23,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 24,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 25,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 26,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 27,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 28,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 29,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 30,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 31,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 32,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 33,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 34,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 35,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 36,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 37,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 38,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 39,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 40,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 41,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 42,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 43,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 44,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 45,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 46,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 47,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 48,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 49,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    }
+   ],
+   "model": "/path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_d1v3/step_00060",
+   "terminated_reason": "budget",
+   "runtime_s": 1026.0
+  },
+  {
+   "task": 11,
+   "suite": "libero_spatial",
+   "init_idx": 0,
+   "native_instruction": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+   "instruction_used": "Pick the akita black bowl between the plate and the ramekin and place it in the center of the plate",
+   "decisions": 50,
+   "invalid_tool": 0,
+   "parse_fail": 0,
+   "exec_failed": 0,
+   "success": false,
+   "actions": [
+    {
+     "step": 0,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 1,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 2,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 3,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 4,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 5,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 6,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 7,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 8,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 9,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 10,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 11,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 12,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 13,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 14,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 15,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 16,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 17,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 18,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 19,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 20,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 21,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 22,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 23,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 24,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 25,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 26,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 27,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 28,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 29,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 30,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 31,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 32,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 33,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 34,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 35,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 36,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 37,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 38,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 39,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 40,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 41,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 42,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 43,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 44,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 45,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 46,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 47,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 48,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 49,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    }
+   ],
+   "model": "/path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_d1v3/step_00060",
+   "terminated_reason": "budget",
+   "runtime_s": 1065.9
+  },
+  {
+   "task": 21,
+   "suite": "libero_object",
+   "init_idx": 0,
+   "native_instruction": "pick up the alphabet soup and place it in the basket",
+   "instruction_used": "Pick the blue-and-yellow alphabet soup can and place it in the basket",
+   "decisions": 50,
+   "invalid_tool": 0,
+   "parse_fail": 0,
+   "exec_failed": 0,
+   "success": false,
+   "actions": [
+    {
+     "step": 0,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 1,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 2,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 3,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 4,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 5,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 6,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 7,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 8,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 9,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 10,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 11,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 12,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 13,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 14,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 15,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 16,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 17,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 18,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 19,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 20,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 21,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 22,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 23,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 24,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 25,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 26,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 27,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 28,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 29,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 30,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 31,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 32,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 33,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 34,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 35,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 36,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 37,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 38,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 39,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 40,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 41,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 42,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 43,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 44,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 45,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 46,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 47,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 48,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 49,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    }
+   ],
+   "model": "/path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_d1v3/step_00060",
+   "terminated_reason": "budget",
+   "runtime_s": 924.3
+  },
+  {
+   "task": 31,
+   "suite": "libero_goal",
+   "init_idx": 0,
+   "native_instruction": "open the middle drawer of the cabinet",
+   "instruction_used": "Fully open the middle layer of the drawer",
+   "decisions": 50,
+   "invalid_tool": 0,
+   "parse_fail": 0,
+   "exec_failed": 0,
+   "success": false,
+   "actions": [
+    {
+     "step": 0,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 1,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 2,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 3,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 4,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 5,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 6,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 7,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 8,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 9,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 10,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 11,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 12,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 13,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 14,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 15,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 16,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 17,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 18,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 19,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 20,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 21,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 22,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 23,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 24,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 25,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 26,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 27,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 28,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 29,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 30,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 31,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 32,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 33,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 34,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 35,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 36,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 37,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 38,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 39,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 40,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 41,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 42,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 43,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 44,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 45,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 46,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 47,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 48,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    },
+    {
+     "step": 49,
+     "ops": 1,
+     "executed": 1,
+     "failed": []
+    }
+   ],
+   "model": "/path/to/workspace/kinex_astra_qwen_distill/checkpoints/run_d1v3/step_00060",
+   "terminated_reason": "budget",
+   "runtime_s": 1027.7
+  }
+ ]
+}

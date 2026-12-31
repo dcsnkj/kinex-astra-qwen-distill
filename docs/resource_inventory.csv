@@ -1,0 +1,13 @@
+﻿asset,kind,location,size_bytes,reusable,evidence
+kinex-benchmark-release metadata,dataset-metadata,local E:\DSH\workspaces\_kinex\meta,10684818,YES,14 files incl. episodes.jsonl(396) / results.csv(396) / instruction-audit.json(132 tasks)
+LIBERO astra-kinex episodes,dataset-episodes,"local _kinex\raw\{details,records,sessions}",10198366,YES,40 eps x 3 dirs; sessions carry 1052 assistant turns
+LIBERO observation images,dataset-images,local _kinex\assets,68991004,YES,"862 PNG, all referenced, 0 missing, 0 cross-episode reuse"
+assets (other environments),dataset-images,NOT PRESENT locally / cloud,0,NO,robotwin/robodojo images not downloaded; not needed for LIBERO main experiment
+Astra-Kinex LIBERO sessions (device/control),dataset-sessions,NOT PRESENT locally,0,NO,only astra-kinex has sessions on disk; astra-device/astra-control exist as metadata only
+Qwen3.5-4B base,model,/path/to/workspace/Astra-CogDistill-VLA/models/Qwen3.5-4B,8.8GB,YES,"matches official Qwen/Qwen3.5-4B @851bf6e; Qwen3_5ForConditionalGeneration, 4.66B BF16"
+Qwen3-VL-4B-Instruct,model,same tree /models/Qwen3-VL-4B-Instruct,8.3GB,YES,"previous project baseline; allowed only as separate control, NOT this project's base"
+Astra-CogDistill-VLA code,code,same tree /Astra-CogDistill-VLA,-,PARTIAL,reusable harness pieces; do NOT reuse old train.py/dataset.py for this project
+LIBERO simulator,sim,/path/to/gpu_workspace/kinex_libero (A800),-,YES,robosuite 1.5.2 + mujoco 3.3.0 in /mnt/afs/xiaoliang/cheaper_rsi/.venv-pro
+A800 4090 server,compute,"volcengine-a800, 8x RTX 4090D 24GB",-,YES,/mnt/afs 100% full (9.4G free); /mnt/afs_engine 610G free -> write to afs_engine only
+ModelArts NPU nodes,compute,"ma-notebook-pb-1 / pb-3, 8x Ascend 910B3 each",-,YES,training target; pb-1 and pb-3 both RUNNING
+SFS 30TB,storage,/mnt/sfs-turbo-wangfei,-,YES,"30T total, 11T free"

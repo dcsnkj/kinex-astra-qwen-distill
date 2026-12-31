@@ -1,0 +1,126 @@
+{
+ "task": 1,
+ "suite": "libero_10",
+ "instruction": "put both the blue-and-yellow alphabet soup can and the tomato sauce in the basket",
+ "init_idx": 0,
+ "n_progs": 14,
+ "ops": [
+  {
+   "i": 0,
+   "decision_idx": 23,
+   "ops": 1,
+   "executed": 1,
+   "failed": [],
+   "used": 20
+  },
+  {
+   "i": 1,
+   "decision_idx": 25,
+   "ops": 0,
+   "executed": 0,
+   "failed": [],
+   "used": 20
+  },
+  {
+   "i": 2,
+   "decision_idx": 27,
+   "ops": 0,
+   "executed": 0,
+   "failed": [],
+   "used": 20
+  },
+  {
+   "i": 3,
+   "decision_idx": 29,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 63
+  },
+  {
+   "i": 4,
+   "decision_idx": 31,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 104
+  },
+  {
+   "i": 5,
+   "decision_idx": 33,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 155
+  },
+  {
+   "i": 6,
+   "decision_idx": 35,
+   "ops": 2,
+   "executed": 2,
+   "failed": [],
+   "used": 180
+  },
+  {
+   "i": 7,
+   "decision_idx": 37,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 208
+  },
+  {
+   "i": 8,
+   "decision_idx": 39,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 257
+  },
+  {
+   "i": 9,
+   "decision_idx": 41,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 300
+  },
+  {
+   "i": 10,
+   "decision_idx": 43,
+   "ops": 3,
+   "executed": 3,
+   "failed": [],
+   "used": 342
+  },
+  {
+   "i": 11,
+   "decision_idx": 45,
+   "ops": 2,
+   "executed": 2,
+   "failed": [],
+   "used": 368
+  },
+  {
+   "i": 12,
+   "decision_idx": 49,
+   "ops": 2,
+   "executed": 2,
+   "failed": [],
+   "used": 389
+  },
+  {
+   "i": 13,
+   "decision_idx": 51,
+   "ops": 3,
+   "executed": 2,
+   "failed": [],
+   "used": 403
+  }
+ ],
+ "success": true,
+ "budget": 600,
+ "terminated": "success",
+ "used": 403,
+ "runtime_s": 192.0
+}

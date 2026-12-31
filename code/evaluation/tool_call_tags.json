@@ -1,0 +1,4 @@
+{
+ "open": "<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>",
+ "close": "</parameter>\\n</function>\\n</tool_call>\\n\\n<IMPORTANT>"
+}
